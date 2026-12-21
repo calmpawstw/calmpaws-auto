@@ -1,0 +1,836 @@
+{
+  "generated": "2026-12-21 20:40",
+  "week_of": "2026 年 12 月 21 日",
+  "ypp": {
+    "subs": 1,
+    "subs_target": 1000,
+    "subs_pct": 0.1,
+    "wh": 2.5,
+    "wh_target": 4000,
+    "wh_pct": 0.1,
+    "ig_followers": 4
+  },
+  "weekly": {
+    "views": {
+      "cur": 1,
+      "prev": 4,
+      "avg4": 2.2,
+      "delta": -75.0
+    },
+    "watch_hours": {
+      "cur": 0.0,
+      "prev": 0.0,
+      "avg4": 0.0,
+      "delta": null
+    },
+    "subs": {
+      "cur": 0,
+      "prev": 0,
+      "avg4": 0.0,
+      "delta": null
+    }
+  },
+  "videos": [
+    {
+      "video_id": "7EPcymEQYdM",
+      "title": "3.0 小時 循環播放｜毛孩日常放鬆背景音樂 ☀️｜安寵 Calm Paws",
+      "scene": null,
+      "title_formula": null,
+      "thumb_style": null,
+      "published_at": "2026-12-19T16:09:34Z",
+      "views": 0,
+      "watch_hours": 0.0,
+      "ctr": 0.0,
+      "avd_sec": 0.0,
+      "subs_gained": 0,
+      "age_days": 2
+    },
+    {
+      "video_id": "KfLKbvTTLcg",
+      "title": "讓毛孩整天保持平靜｜日常療癒背景音樂 3.0 小時 ☀️｜安寵 Calm Paws",
+      "scene": null,
+      "title_formula": null,
+      "thumb_style": null,
+      "published_at": "2026-12-16T20:45:30Z",
+      "views": 0,
+      "watch_hours": 0.0,
+      "ctr": 0.0,
+      "avd_sec": 0.0,
+      "subs_gained": 0,
+      "age_days": 5
+    },
+    {
+      "video_id": "xoN4-T6zlFA",
+      "title": "讓毛孩整天保持平靜｜日常療癒背景音樂 3.0 小時 ☀️｜安寵 Calm Paws",
+      "scene": null,
+      "title_formula": null,
+      "thumb_style": null,
+      "published_at": "2026-12-16T05:42:41Z",
+      "views": 0,
+      "watch_hours": 0.0,
+      "ctr": 0.0,
+      "avd_sec": 0.0,
+      "subs_gained": 0,
+      "age_days": 5
+    },
+    {
+      "video_id": "lZfym0teANE",
+      "title": "3.0 小時 整夜播放｜毛孩深層睡眠音樂 🌙｜安寵 Calm Paws",
+      "scene": null,
+      "title_formula": null,
+      "thumb_style": null,
+      "published_at": "2026-12-14T02:58:02Z",
+      "views": 0,
+      "watch_hours": 0.0,
+      "ctr": 0.0,
+      "avd_sec": 0.0,
+      "subs_gained": 0,
+      "age_days": 7
+    },
+    {
+      "video_id": "ZQBri4kvpjM",
+      "title": "讓毛孩整天保持平靜｜日常療癒背景音樂 3.0 小時 ☀️｜安寵 Calm Paws",
+      "scene": null,
+      "title_formula": null,
+      "thumb_style": null,
+      "published_at": "2026-12-12T04:30:36Z",
+      "views": 0,
+      "watch_hours": 0.0,
+      "ctr": 0.0,
+      "avd_sec": 0.0,
+      "subs_gained": 0,
+      "age_days": 9
+    },
+    {
+      "video_id": "8GsBvG5SiX4",
+      "title": "讓毛孩一夜好眠｜深層睡眠療癒音樂 3.0 小時 🌙｜安寵 Calm Paws",
+      "scene": null,
+      "title_formula": null,
+      "thumb_style": null,
+      "published_at": "2026-12-05T19:45:53Z",
+      "views": 0,
+      "watch_hours": 0.0,
+      "ctr": 0.0,
+      "avd_sec": 0.0,
+      "subs_gained": 0,
+      "age_days": 16
+    },
+    {
+      "video_id": "Yisg_MibvHI",
+      "title": "讓毛孩看醫生不再發抖｜就醫緊張舒緩音樂 3.0 小時 🏥｜安寵 Calm Paws",
+      "scene": null,
+      "title_formula": null,
+      "thumb_style": null,
+      "published_at": "2026-12-02T09:11:42Z",
+      "views": 0,
+      "watch_hours": 0.0,
+      "ctr": 0.0,
+      "avd_sec": 0.0,
+      "subs_gained": 0,
+      "age_days": 19
+    },
+    {
+      "video_id": "diMNdn9qOK4",
+      "title": "3.0 小時 整夜播放｜毛孩深層睡眠音樂 🌙｜安寵 Calm Paws",
+      "scene": null,
+      "title_formula": null,
+      "thumb_style": null,
+      "published_at": "2026-12-01T00:32:30Z",
+      "views": 0,
+      "watch_hours": 0.0,
+      "ctr": 0.0,
+      "avd_sec": 0.0,
+      "subs_gained": 0,
+      "age_days": 20
+    },
+    {
+      "video_id": "sp8JdUwiKSs",
+      "title": "3.0 小時 就醫前陪伴｜毛孩緊張舒緩音樂 🏥｜安寵 Calm Paws",
+      "scene": null,
+      "title_formula": null,
+      "thumb_style": null,
+      "published_at": "2026-11-28T19:23:15Z",
+      "views": 0,
+      "watch_hours": 0.0,
+      "ctr": 0.0,
+      "avd_sec": 0.0,
+      "subs_gained": 0,
+      "age_days": 23
+    },
+    {
+      "video_id": "6oLGXAdJ3HQ",
+      "title": "讓毛孩整天保持平靜｜日常療癒背景音樂 3.0 小時 ☀️｜安寵 Calm Paws",
+      "scene": null,
+      "title_formula": null,
+      "thumb_style": null,
+      "published_at": "2026-11-25T20:59:22Z",
+      "views": 0,
+      "watch_hours": 0.0,
+      "ctr": 0.0,
+      "avd_sec": 0.0,
+      "subs_gained": 0,
+      "age_days": 26
+    },
+    {
+      "video_id": "1NfGkcI9fvk",
+      "title": "3.0 小時 整夜播放｜毛孩深層睡眠音樂 🌙｜安寵 Calm Paws",
+      "scene": null,
+      "title_formula": null,
+      "thumb_style": null,
+      "published_at": "2026-11-23T23:08:20Z",
+      "views": 0,
+      "watch_hours": 0.0,
+      "ctr": 0.0,
+      "avd_sec": 0.0,
+      "subs_gained": 0,
+      "age_days": 28
+    },
+    {
+      "video_id": "jCxVJgwK4l4",
+      "title": "",
+      "scene": "relax",
+      "title_formula": "duration_first",
+      "thumb_style": "big_text_closeup",
+      "published_at": "2026-11-21T18:06:10.262398+00:00",
+      "views": 0,
+      "watch_hours": 0.0,
+      "ctr": 0.0,
+      "avd_sec": 0.0,
+      "subs_gained": 0,
+      "age_days": 30
+    }
+  ],
+  "reels": [
+    {
+      "media_id": "18123572537085880",
+      "permalink": null,
+      "hook_style": "text_question",
+      "published_at": "2026-12-21T20:04:50.869570+00:00",
+      "reach": 0,
+      "plays": 0,
+      "saves": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "media_id": "18183776353382017",
+      "permalink": null,
+      "hook_style": "text_question",
+      "published_at": "2026-12-20T15:58:40.504850+00:00",
+      "reach": 0,
+      "plays": 0,
+      "saves": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "media_id": "17984752107134565",
+      "permalink": null,
+      "hook_style": "text_question",
+      "published_at": "2026-12-19T15:42:18.981684+00:00",
+      "reach": 0,
+      "plays": 0,
+      "saves": 0,
+      "shares": 0,
+      "likes": 1,
+      "comments": 0
+    },
+    {
+      "media_id": "17955993405086639",
+      "permalink": null,
+      "hook_style": "text_question",
+      "published_at": "2026-12-18T16:39:30.500793+00:00",
+      "reach": 0,
+      "plays": 0,
+      "saves": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "media_id": "18024418250957947",
+      "permalink": null,
+      "hook_style": "text_question",
+      "published_at": "2026-12-17T17:05:57.492289+00:00",
+      "reach": 0,
+      "plays": 0,
+      "saves": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "media_id": "18096038381298287",
+      "permalink": null,
+      "hook_style": "text_question",
+      "published_at": "2026-12-16T20:11:09.065797+00:00",
+      "reach": 0,
+      "plays": 0,
+      "saves": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "media_id": "18138460216751936",
+      "permalink": null,
+      "hook_style": "text_question",
+      "published_at": "2026-12-16T04:57:57.460372+00:00",
+      "reach": 0,
+      "plays": 0,
+      "saves": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "media_id": "17970828072236545",
+      "permalink": null,
+      "hook_style": "text_question",
+      "published_at": "2026-12-15T08:18:48.631888+00:00",
+      "reach": 0,
+      "plays": 0,
+      "saves": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "media_id": "18140132911779015",
+      "permalink": null,
+      "hook_style": "text_question",
+      "published_at": "2026-12-14T02:21:42.497504+00:00",
+      "reach": 0,
+      "plays": 0,
+      "saves": 0,
+      "shares": 0,
+      "likes": 5,
+      "comments": 0
+    },
+    {
+      "media_id": "17946706041424038",
+      "permalink": null,
+      "hook_style": "text_question",
+      "published_at": "2026-12-13T02:35:51.165607+00:00",
+      "reach": 0,
+      "plays": 0,
+      "saves": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0
+    }
+  ],
+  "arms": {
+    "scene": [
+      {
+        "value": "car_travel",
+        "n": 0,
+        "mean": 0.5,
+        "ci_low": 0,
+        "ci_high": 1,
+        "active": false
+      },
+      {
+        "value": "kitten_calm",
+        "n": 0,
+        "mean": 0.5,
+        "ci_low": 0,
+        "ci_high": 1,
+        "active": false
+      },
+      {
+        "value": "senior_pet",
+        "n": 0,
+        "mean": 0.5,
+        "ci_low": 0,
+        "ci_high": 1,
+        "active": false
+      },
+      {
+        "value": "sleep_night",
+        "n": 0,
+        "mean": 0.5,
+        "ci_low": 0,
+        "ci_high": 1,
+        "active": false
+      },
+      {
+        "value": "thunderstorm",
+        "n": 0,
+        "mean": 0.5,
+        "ci_low": 0,
+        "ci_high": 1,
+        "active": false
+      },
+      {
+        "value": "relax",
+        "n": 191,
+        "mean": 0.263,
+        "ci_low": 0.201,
+        "ci_high": 0.325,
+        "active": true
+      },
+      {
+        "value": "sleep",
+        "n": 410,
+        "mean": 0.205,
+        "ci_low": 0.166,
+        "ci_high": 0.244,
+        "active": true
+      },
+      {
+        "value": "vet_visit",
+        "n": 461,
+        "mean": 0.199,
+        "ci_low": 0.163,
+        "ci_high": 0.235,
+        "active": true
+      },
+      {
+        "value": "separation_anxiety",
+        "n": 327,
+        "mean": 0.137,
+        "ci_low": 0.1,
+        "ci_high": 0.174,
+        "active": true
+      }
+    ],
+    "title_formula": [
+      {
+        "value": "duration_first",
+        "n": 15,
+        "mean": 0.059,
+        "ci_low": 0,
+        "ci_high": 0.168,
+        "active": true
+      },
+      {
+        "value": "problem_first",
+        "n": 18,
+        "mean": 0.05,
+        "ci_low": 0,
+        "ci_high": 0.143,
+        "active": false
+      },
+      {
+        "value": "outcome_first",
+        "n": 21,
+        "mean": 0.044,
+        "ci_low": 0,
+        "ci_high": 0.125,
+        "active": true
+      },
+      {
+        "value": "scenario_first",
+        "n": 26,
+        "mean": 0.036,
+        "ci_low": 0,
+        "ci_high": 0.103,
+        "active": false
+      }
+    ],
+    "thumb_style": [
+      {
+        "value": "big_text_closeup",
+        "n": 6,
+        "mean": 0.125,
+        "ci_low": 0,
+        "ci_high": 0.341,
+        "active": true
+      },
+      {
+        "value": "minimal_illust",
+        "n": 15,
+        "mean": 0.059,
+        "ci_low": 0,
+        "ci_high": 0.168,
+        "active": false
+      },
+      {
+        "value": "realistic_sleep",
+        "n": 23,
+        "mean": 0.04,
+        "ci_low": 0,
+        "ci_high": 0.115,
+        "active": false
+      },
+      {
+        "value": "split_beforeafter",
+        "n": 36,
+        "mean": 0.026,
+        "ci_low": 0,
+        "ci_high": 0.077,
+        "active": true
+      }
+    ],
+    "duration_h": [
+      {
+        "value": "10",
+        "n": 0,
+        "mean": 0.5,
+        "ci_low": 0,
+        "ci_high": 1,
+        "active": false
+      },
+      {
+        "value": "3",
+        "n": 0,
+        "mean": 0.5,
+        "ci_low": 0,
+        "ci_high": 1,
+        "active": true
+      },
+      {
+        "value": "8",
+        "n": 0,
+        "mean": 0.5,
+        "ci_low": 0,
+        "ci_high": 1,
+        "active": false
+      },
+      {
+        "value": "1",
+        "n": 21,
+        "mean": 0.043,
+        "ci_low": 0,
+        "ci_high": 0.125,
+        "active": true
+      },
+      {
+        "value": "2",
+        "n": 23,
+        "mean": 0.04,
+        "ci_low": 0,
+        "ci_high": 0.115,
+        "active": true
+      }
+    ],
+    "upload_slot": [
+      {
+        "value": "sat_10",
+        "n": 18,
+        "mean": 0.05,
+        "ci_low": 0,
+        "ci_high": 0.143,
+        "active": true
+      },
+      {
+        "value": "mon_08",
+        "n": 26,
+        "mean": 0.036,
+        "ci_low": 0,
+        "ci_high": 0.103,
+        "active": false
+      },
+      {
+        "value": "wed_20",
+        "n": 36,
+        "mean": 0.026,
+        "ci_low": 0,
+        "ci_high": 0.077,
+        "active": true
+      }
+    ],
+    "reel_hook": [
+      {
+        "value": "owner_pov",
+        "n": 58,
+        "mean": 0.317,
+        "ci_low": 0.2,
+        "ci_high": 0.433,
+        "active": false
+      },
+      {
+        "value": "text_question",
+        "n": 914,
+        "mean": 0.235,
+        "ci_low": 0.208,
+        "ci_high": 0.262,
+        "active": true
+      },
+      {
+        "value": "pet_sleeping_immediate",
+        "n": 282,
+        "mean": 0.131,
+        "ci_low": 0.092,
+        "ci_high": 0.17,
+        "active": true
+      },
+      {
+        "value": "before_after",
+        "n": 55,
+        "mean": 0.018,
+        "ci_low": 0,
+        "ci_high": 0.051,
+        "active": false
+      }
+    ],
+    "hashtag_set": [
+      {
+        "value": "broad_tw",
+        "n": 669,
+        "mean": 0.242,
+        "ci_low": 0.21,
+        "ci_high": 0.275,
+        "active": true
+      },
+      {
+        "value": "mixed",
+        "n": 562,
+        "mean": 0.191,
+        "ci_low": 0.159,
+        "ci_high": 0.224,
+        "active": true
+      },
+      {
+        "value": "niche_behavior",
+        "n": 78,
+        "mean": 0.013,
+        "ci_low": 0,
+        "ci_high": 0.037,
+        "active": false
+      }
+    ]
+  },
+  "decisions": [],
+  "flags": [
+    {
+      "ts": "2026-12-14T03:00:20.764207",
+      "severity": "warn",
+      "kind": "留存率偏低",
+      "detail": "平均留存 0.0%，長片觀眾流失快，建議檢查開頭 30 秒與音樂實際品質"
+    },
+    {
+      "ts": "2026-12-14T03:00:20.764207",
+      "severity": "warn",
+      "kind": "訂閱停滯",
+      "detail": "連續 14 天 0 新訂閱，需檢視頻道定位與導流"
+    },
+    {
+      "ts": "2026-12-14T03:00:20.807356",
+      "severity": "warn",
+      "kind": "留存率偏低",
+      "detail": "平均留存 0.0%，長片觀眾流失快，建議檢查開頭 30 秒與音樂實際品質"
+    },
+    {
+      "ts": "2026-12-14T03:00:20.807356",
+      "severity": "warn",
+      "kind": "訂閱停滯",
+      "detail": "連續 14 天 0 新訂閱，需檢視頻道定位與導流"
+    },
+    {
+      "ts": "2026-12-21T20:40:59.419925",
+      "severity": "warn",
+      "kind": "留存率偏低",
+      "detail": "平均留存 0.0%，長片觀眾流失快，建議檢查開頭 30 秒與音樂實際品質"
+    },
+    {
+      "ts": "2026-12-21T20:40:59.419925",
+      "severity": "warn",
+      "kind": "訂閱停滯",
+      "detail": "連續 14 天 0 新訂閱，需檢視頻道定位與導流"
+    },
+    {
+      "ts": "2026-12-21T20:40:59.469063",
+      "severity": "warn",
+      "kind": "留存率偏低",
+      "detail": "平均留存 0.0%，長片觀眾流失快，建議檢查開頭 30 秒與音樂實際品質"
+    },
+    {
+      "ts": "2026-12-21T20:40:59.469063",
+      "severity": "warn",
+      "kind": "訂閱停滯",
+      "detail": "連續 14 天 0 新訂閱，需檢視頻道定位與導流"
+    }
+  ],
+  "costs": [
+    {
+      "service": "Anthropic",
+      "usd": 1.3499999999999999
+    },
+    {
+      "service": "Replicate",
+      "usd": 2.6999999999999997
+    }
+  ],
+  "cost_total": 4.05,
+  "plan": [
+    {
+      "scene": "sleep",
+      "title_formula": "outcome_first",
+      "thumb_style": "split_beforeafter",
+      "duration_h": "3",
+      "upload_slot": "sat_10"
+    },
+    {
+      "scene": "vet_visit",
+      "title_formula": "duration_first",
+      "thumb_style": "big_text_closeup",
+      "duration_h": "3",
+      "upload_slot": "wed_20"
+    },
+    {
+      "scene": "separation_anxiety",
+      "title_formula": "duration_first",
+      "thumb_style": "split_beforeafter",
+      "duration_h": "3",
+      "upload_slot": "wed_20"
+    }
+  ],
+  "revenue": {
+    "by_period": {},
+    "cost_by_period": {
+      "2026-07": 158.0,
+      "2026-08": 619.0,
+      "2026-09": 518.0,
+      "2026-10": 432.0,
+      "2026-11": 518.0,
+      "2026-12": 288.0
+    },
+    "total_revenue_twd": 0,
+    "total_cost_twd": 2533.0,
+    "net_twd": -2533.0
+  },
+  "projection": {
+    "status": {
+      "subs": 1,
+      "hours": 2.5,
+      "subs_pct": 0.1,
+      "hours_pct": 0.1,
+      "as_of": "2026-12-21"
+    },
+    "rate": {
+      "subs_per_day": 0.0,
+      "hours_per_day": 0.0,
+      "days": 27,
+      "reliable": true
+    },
+    "days_to_subs": null,
+    "days_to_hours": null,
+    "verdict": "目前成長率為零，照這個速度不會達標"
+  },
+  "keywords": [
+    {
+      "term": "狗狗怕打雷",
+      "lang": "en",
+      "opportunity": 1.0,
+      "top_median_views": 6749,
+      "top_median_subs": 1960
+    },
+    {
+      "term": "狗怕打雷",
+      "lang": "en",
+      "opportunity": 0.98,
+      "top_median_views": 17524,
+      "top_median_subs": 1620
+    },
+    {
+      "term": "狗狗音樂",
+      "lang": "zh-TW",
+      "opportunity": 0.88,
+      "top_median_views": 769934,
+      "top_median_subs": 4070
+    },
+    {
+      "term": "狗狗焦慮音樂",
+      "lang": "zh-TW",
+      "opportunity": 0.88,
+      "top_median_views": 765437,
+      "top_median_subs": 4120
+    },
+    {
+      "term": "白噪音 寵物",
+      "lang": "en",
+      "opportunity": 0.88,
+      "top_median_views": 690078,
+      "top_median_subs": 8430
+    },
+    {
+      "term": "寵物音樂無廣告",
+      "lang": "zh-TW",
+      "opportunity": 0.86,
+      "top_median_views": 769934,
+      "top_median_subs": 8430
+    },
+    {
+      "term": "寵物放鬆",
+      "lang": "zh-TW",
+      "opportunity": 0.86,
+      "top_median_views": 384473,
+      "top_median_subs": 3000
+    },
+    {
+      "term": "分離焦慮 狗",
+      "lang": "zh-TW",
+      "opportunity": 0.82,
+      "top_median_views": 56023,
+      "top_median_subs": 185000
+    },
+    {
+      "term": "狗狗焦慮",
+      "lang": "zh-TW",
+      "opportunity": 0.8,
+      "top_median_views": 50366,
+      "top_median_subs": 150000
+    },
+    {
+      "term": "分離焦慮 狗狗",
+      "lang": "zh-TW",
+      "opportunity": 0.8,
+      "top_median_views": 68529,
+      "top_median_subs": 209000
+    }
+  ],
+  "competitors": [
+    {
+      "title": "Relax My Dog - Relaxing Music for Dogs",
+      "subs": 2040000,
+      "recent_uploads": 10,
+      "avg_recent_views": 995
+    },
+    {
+      "title": "PetTunes - Music for Pets",
+      "subs": 767000,
+      "recent_uploads": 1,
+      "avg_recent_views": 2546
+    },
+    {
+      "title": "뮤직 메이트 Music Mate",
+      "subs": 501000,
+      "recent_uploads": 1,
+      "avg_recent_views": 4244
+    },
+    {
+      "title": "放鬆音樂 - Relaxing Music Sleep",
+      "subs": 337000,
+      "recent_uploads": 0,
+      "avg_recent_views": 65033
+    },
+    {
+      "title": "Healing & Meditation",
+      "subs": 331000,
+      "recent_uploads": 10,
+      "avg_recent_views": 21953
+    },
+    {
+      "title": "Cats Only Channel",
+      "subs": 317000,
+      "recent_uploads": 0,
+      "avg_recent_views": 288347
+    },
+    {
+      "title": "Empti Music |Healing Music for Sleep & Mindfulness",
+      "subs": 231000,
+      "recent_uploads": 10,
+      "avg_recent_views": 352
+    },
+    {
+      "title": "Relax with TV Backgrounds",
+      "subs": 210000,
+      "recent_uploads": 1,
+      "avg_recent_views": 20632
+    }
+  ]
+}
